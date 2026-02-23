@@ -1,3 +1,4 @@
+
 import logging
 import sqlite3
 import datetime
@@ -14,6 +15,7 @@ from aiogram.utils.keyboard import InlineKeyboardBuilder
 
 # ========== НАСТРОЙКИ ==========
 BOT_TOKEN = "8095288450:AAGDElaoSyCkzQ9T8gyfg4xLKTrEXfig_P4"
+
 # Настройка логирования
 logging.basicConfig(level=logging.INFO)
 
@@ -861,5 +863,6 @@ async def main():
     await dp.start_polling(bot)
 
 if __name__ == "__main__":
+    # Не забываем импортировать aiosqlite (добавим в начало файла, но здесь для ясности)
     import aiosqlite
     asyncio.run(main())
